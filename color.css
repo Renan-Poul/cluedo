@@ -1,0 +1,16 @@
+:root{
+--color-renan: #86ebff; /* selectionner la coleur*/
+}
+html{
+    background-color: var(--color-renan); /* met la couleur sur la page*/
+}
+h1 {
+ text-align: center;
+}
+p {
+ text-align: center;
+}
+h2 {
+ text-align: center;
+}
+
