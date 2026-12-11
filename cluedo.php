@@ -9,7 +9,7 @@ if (isset($_GET['page'])) {
 }
 $message = '';
 
-// 0. Retour ou nouvelle partie : on réinitialise tout (personnage compris)
+// 0. Retour ou nouvelle partie 
 if ($page == 'retour') {
     session_destroy();
     header('Location: cluedo.php');
@@ -46,7 +46,7 @@ function adjacentes($sqlite, $piece) {
     return $tab;
 }
 
-// 1. Le joueur choisit son personnage (ex : cluedo.php?perso=Mlle Rose)
+// Le joueur choisit son personnage 
 if (isset($_GET['perso'])) {
     $_SESSION['joueur'] = $_GET['perso'];
 }
