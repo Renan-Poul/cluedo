@@ -182,6 +182,8 @@ if ($_GET["page"] == "retour")
 
 <?php } ?>
 
+
+<img src="image/cluedo.png" alt="">
 </body>
 </html>
 <?php
