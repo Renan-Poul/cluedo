@@ -1,5 +1,5 @@
 :root{
---color-renan: #86ebff; /* selectionner la coleur*/
+--color-renan: #8fadb3; /* selectionner la coleur*/
 }
 html{
     background-color: var(--color-renan); /* met la couleur sur la page*/
@@ -14,3 +14,9 @@ h2 {
  text-align: center;
 }
 
+input[readonly] {
+   background-color: #8fadb3;
+    color: #555;
+    border: 1px solid #8fadb3;
+    cursor: not-allowed;
+}
