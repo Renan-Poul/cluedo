@@ -59,6 +59,35 @@ if ($_GET["page"] == "retour")
 ?>
 <h1>Cluedo</h1>
 
+<h2>proposition</h2>
+<a href="cluedo.php?page=solution">proposition</a>
+
+<?php
+
+ if (!isset($_SESSION['joueur']))  ?>
+
+    <h2>Choisissez votre personnage</h2>
+    <?php if (!isset($_SESSION['joueur'])) { ?>
+
+    <h2>Choisissez votre personnage</h2>
+<?php foreach (liste($sqlite, 'SELECT nom_personnage FROM personnages') as $nom) { ?>
+    <a href="cluedo.php?perso=<?= $nom ?>"><?= $nom ?></a><br>
+<?php } ?>
+
+<?php } else { ?>
+
+    <p>Vous jouez : <strong><?= $_SESSION['joueur'] ?></strong></p>
+
+<?php } ?>
+<a href="cluedo.php?page=sauvegarde">sauvegarde</a>
+
+<?php
+if (isset($_GET['solution']) === 'sauvegarde') {
+    
+}
+?>
+
+
 </body>
 </html>
 <?php
